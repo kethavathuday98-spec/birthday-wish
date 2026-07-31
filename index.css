@@ -1,0 +1,920 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #080812;
+  color: white;
+}
+
+/* =====================================================
+   LOGIN
+===================================================== */
+
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background:
+    radial-gradient(circle at 20% 20%, #ff3cac55, transparent 30%),
+    radial-gradient(circle at 80% 80%, #784ba055, transparent 30%), #080812;
+}
+
+.login-card {
+  width: 400px;
+
+  padding: 45px 35px;
+
+  border-radius: 30px;
+
+  background: #ffffff10;
+
+  border: 1px solid #ffffff20;
+
+  backdrop-filter: blur(20px);
+
+  text-align: center;
+
+  box-shadow: 0 25px 80px #00000080;
+}
+
+.login-icon {
+  font-size: 70px;
+
+  margin-bottom: 15px;
+}
+
+.login-card h1 {
+  font-size: 32px;
+
+  margin-bottom: 10px;
+}
+
+.login-card p {
+  color: #aaa;
+
+  margin-bottom: 30px;
+}
+
+.login-card input {
+  width: 100%;
+
+  padding: 15px;
+
+  margin-bottom: 15px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ffffff20;
+
+  background: #ffffff08;
+
+  color: white;
+
+  outline: none;
+
+  font-size: 15px;
+}
+
+.login-card input:focus {
+  border-color: #ff3cac;
+}
+
+.login-btn {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: linear-gradient(90deg, #ff3cac, #784ba0);
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 30px #ff3cac55;
+}
+
+/* =====================================================
+   HOME
+===================================================== */
+
+.home {
+  display: none;
+}
+
+.home.show-home {
+  display: block;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+  min-height: 90vh;
+
+  padding: 100px 9%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background:
+    radial-gradient(circle at 70% 30%, #ff3cac33, transparent 35%),
+    radial-gradient(circle at 20% 70%, #784ba033, transparent 35%);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.small-label,
+.section-heading span,
+.message-content > span,
+.duke-info > span,
+.final-card > span {
+  color: #ff5fc7;
+
+  font-size: 13px;
+
+  letter-spacing: 3px;
+
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 7vw, 85px);
+
+  line-height: 0.95;
+
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  display: block;
+
+  background: linear-gradient(90deg, #ff3cac, #784ba0, #2b86c5);
+
+  -webkit-background-clip: text;
+
+  background-clip: text;
+
+  color: transparent;
+}
+
+.hero p {
+  max-width: 560px;
+
+  color: #aaa;
+
+  line-height: 1.8;
+
+  font-size: 17px;
+}
+
+.explore-btn {
+  display: inline-block;
+
+  text-decoration: none;
+
+  margin-top: 35px;
+
+  padding: 16px 25px;
+
+  background: white;
+
+  color: #111;
+
+  border-radius: 50px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  transform: translateY(-3px);
+}
+
+.hero-cake {
+  position: relative;
+
+  font-size: 200px;
+
+  animation: floating 3s ease-in-out infinite;
+}
+
+.hero-cake span {
+  position: absolute;
+
+  font-size: 60px;
+}
+
+.hero-cake span:first-child {
+  top: -20px;
+
+  left: -40px;
+}
+
+.hero-cake span:last-child {
+  right: -30px;
+
+  bottom: 20px;
+}
+
+@keyframes floating {
+  50% {
+    transform: translateY(-20px) rotate(3deg);
+  }
+}
+
+/* =====================================================
+   TEMPLATES
+===================================================== */
+
+.templates-section {
+  padding: 100px 8%;
+}
+
+.section-heading {
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.section-heading h2 {
+  font-size: 45px;
+
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: #aaa;
+}
+
+.template-grid {
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 18px;
+}
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.template-card {
+  min-height: 390px;
+
+  padding: 25px;
+
+  border-radius: 25px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  border: 1px solid #ffffff15;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+.template-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 25px 50px #00000050;
+}
+
+/* Card backgrounds */
+
+.royal {
+  background: linear-gradient(145deg, #32124f, #9b3f88);
+}
+
+.heart {
+  background: linear-gradient(145deg, #541a34, #ff416c);
+}
+
+.fun {
+  background: linear-gradient(145deg, #143d59, #29a8ab);
+}
+
+.professional {
+  background: linear-gradient(145deg, #1b1d3b, #4b4e9b);
+}
+
+.special {
+  background: linear-gradient(145deg, #452c63, #734b6d);
+}
+
+/* Card content */
+
+.template-content {
+  position: relative;
+
+  z-index: 2;
+}
+
+.template-number {
+  font-size: 12px;
+
+  opacity: 0.6;
+}
+
+.template-icon {
+  font-size: 65px;
+
+  margin: 40px 0 25px;
+}
+
+.template-card h3 {
+  font-size: 23px;
+
+  margin-bottom: 15px;
+}
+
+.template-card p {
+  color: #ffffffb5;
+
+  line-height: 1.6;
+
+  font-size: 14px;
+}
+
+/* Read wish button */
+
+.wish-btn {
+  padding: 12px 18px;
+
+  margin-top: 25px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  background: white;
+
+  color: #222;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.wish-btn:hover {
+  transform: scale(1.05);
+}
+
+/* =====================================================
+   WISH DISPLAY
+===================================================== */
+
+.wish-display {
+  padding: 70px 8%;
+
+  display: none;
+}
+
+.wish-display.show-wish {
+  display: flex;
+
+  justify-content: center;
+}
+
+.wish-box {
+  width: 100%;
+
+  max-width: 800px;
+
+  text-align: center;
+
+  padding: 50px;
+
+  border-radius: 35px;
+
+  background: linear-gradient(135deg, #ff3cac20, #784ba040);
+
+  border: 1px solid #ffffff20;
+
+  box-shadow: 0 25px 80px #00000050;
+}
+
+/* IMPORTANT IMAGE */
+
+.wish-image {
+  display: block;
+
+  width: 100%;
+
+  max-width: 700px;
+
+  height: 700px;
+
+  object-fit: cover;
+
+  border-radius: 25px;
+
+  margin: 0 auto 25px;
+
+  background: #111;
+}
+
+.big-emoji {
+  font-size: 70px;
+}
+
+.wish-box span {
+  color: #ff5fc7;
+
+  font-size: 12px;
+
+  letter-spacing: 3px;
+}
+
+.wish-box h2 {
+  font-size: 40px;
+
+  margin: 15px;
+}
+
+.wish-box p {
+  color: #ddd;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+}
+
+.close-btn {
+  margin-top: 25px;
+
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  cursor: pointer;
+}
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.message-section {
+  padding: 150px 8%;
+
+  background: #10101c;
+}
+
+.message-content {
+  max-width: 900px;
+
+  margin: auto;
+
+  text-align: center;
+}
+
+.message-content h2 {
+  font-size: clamp(35px, 5vw, 65px);
+
+  margin: 25px 0;
+}
+
+.message-content p {
+  color: #aaa;
+
+  line-height: 1.9;
+
+  font-size: 17px;
+}
+
+.boolean-btn {
+  margin-top: 35px;
+
+  padding: 15px 25px;
+
+  background: #ffffff12;
+
+  color: white;
+
+  border: 1px solid #ffffff30;
+
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.boolean-btn.active {
+  background: #26d07c;
+
+  color: #07130d;
+}
+
+.hidden-message {
+  display: none;
+
+  margin: 30px auto 0;
+
+  max-width: 700px;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  background: #ffffff08;
+
+  line-height: 1.7;
+}
+
+.hidden-message.show-message {
+  display: block;
+}
+
+/* =====================================================
+   DUKE
+===================================================== */
+
+.duke-section {
+  padding: 100px 8%;
+}
+
+.duke-card {
+  min-height: 500px;
+
+  border-radius: 35px;
+
+  padding: 60px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 50px;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at 80% 50%, #ff5f0018, transparent 35%),
+    linear-gradient(120deg, #161616, #2b2b2b);
+
+  border: 1px solid #ffffff15;
+}
+
+.duke-info {
+  max-width: 500px;
+}
+
+.duke-info h2 {
+  font-size: 65px;
+
+  line-height: 0.95;
+
+  margin: 20px 0;
+}
+
+.duke-info strong {
+  color: #ff5f00;
+}
+
+.duke-info p {
+  color: #aaa;
+
+  line-height: 1.8;
+}
+
+.love-lines {
+  margin-top: 25px;
+}
+
+.love-lines div {
+  margin: 12px 0;
+
+  color: #ddd;
+}
+
+.love-lines span {
+  color: #ff5f00;
+
+  margin-right: 10px;
+
+  font-weight: bold;
+}
+
+.ride-btn {
+  padding: 15px 25px;
+
+  margin-top: 25px;
+
+  background: #ff5f00;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 50px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.bike-container {
+  max-width: 500px;
+
+  text-align: center;
+}
+
+.duke-bike {
+  width: 100%;
+
+  max-width: 500px;
+
+  border-radius: 25px;
+
+  display: block;
+
+  animation: bikeFloat 4s ease-in-out infinite;
+}
+
+@keyframes bikeFloat {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.bike-label {
+  margin-top: 15px;
+}
+
+.bike-label span {
+  display: block;
+
+  color: #ff5f00;
+
+  font-size: 30px;
+
+  font-weight: bold;
+}
+
+.bike-label small {
+  letter-spacing: 5px;
+
+  color: #888;
+}
+
+/* =====================================================
+   FINAL
+===================================================== */
+
+.final-section {
+  padding: 120px 8%;
+
+  text-align: center;
+
+  background: radial-gradient(circle, #ff3cac20, transparent 60%);
+}
+
+.final-card {
+  max-width: 800px;
+
+  margin: auto;
+}
+
+.final-heart {
+  font-size: 80px;
+
+  animation: heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat {
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.final-card h2 {
+  font-size: clamp(40px, 6vw, 70px);
+
+  margin: 25px 0;
+}
+
+.final-card p {
+  color: #aaa;
+
+  line-height: 1.8;
+
+  font-size: 17px;
+}
+
+.final-line {
+  margin-top: 35px;
+
+  font-style: italic;
+
+  color: #ff5fc7;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+  text-align: center;
+
+  padding: 60px 20px;
+
+  border-top: 1px solid #ffffff10;
+}
+
+footer p {
+  margin-top: 10px;
+
+  color: #888;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+  .template-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero {
+    text-align: center;
+
+    flex-direction: column;
+
+    gap: 50px;
+  }
+
+  .hero-content {
+    max-width: 800px;
+  }
+
+  .hero p {
+    margin: auto;
+  }
+
+  .duke-card {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .duke-info {
+    max-width: 800px;
+  }
+
+  .bike-container {
+    width: 100%;
+  }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+  .login-card {
+    width: 90%;
+
+    padding: 35px 25px;
+  }
+
+  .hero {
+    min-height: auto;
+
+    padding: 80px 5% 70px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-cake {
+    font-size: 120px;
+  }
+
+  .hero-cake span {
+    font-size: 40px;
+  }
+
+  .templates-section,
+  .message-section,
+  .duke-section,
+  .final-section {
+    padding-left: 5%;
+
+    padding-right: 5%;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .template-grid {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+  .template-card {
+    min-height: 420px;
+  }
+
+  .template-icon {
+    margin-top: 60px;
+  }
+
+  .wish-display {
+    padding: 50px 5%;
+  }
+
+  .wish-box {
+    padding: 25px 18px;
+  }
+
+  .wish-image {
+    height: 280px;
+  }
+
+  .wish-box h2 {
+    font-size: 30px;
+  }
+
+  .wish-box p {
+    font-size: 16px;
+  }
+
+  .duke-card {
+    padding: 35px 20px;
+  }
+
+  .duke-info h2 {
+    font-size: 45px;
+  }
+
+  .duke-info p {
+    font-size: 15px;
+  }
+
+  .bike-container {
+    width: 100%;
+  }
+
+  .duke-bike {
+    width: 100%;
+  }
+
+  .love-lines {
+    text-align: left;
+  }
+
+  .final-card h2 {
+    font-size: 42px;
+  }
+}
